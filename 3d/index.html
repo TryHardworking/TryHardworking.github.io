@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta name="description" content="TRY/HARD — интерактивный 3D-портрет автора.">
+  <title>TRY/HARD / 3D portrait</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="3d.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../">TRY<span>/</span>HARD</a>
+    <nav aria-label="Навигация"><a href="../#work">Работы</a><a href="../#contact">Контакт</a></nav>
+    <span class="top-tag">DIGITAL SELF / 001</span>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div class="copy">
+        <p class="eyebrow"><b>03D</b><span>PERSONAL ARCHIVE</span></p>
+        <h1 id="title">Собран<br><em>в объёме.</em></h1>
+        <p class="lead">Интерактивный портрет TRY/HARD. Крути модель, изучай детали и загляни на оборотную сторону.</p>
+        <div class="actions">
+          <button id="effect" class="primary" aria-pressed="true" type="button">Детали <small id="effect-state">ВКЛ</small></button>
+          <button id="flip" class="ghost" type="button">180°</button>
+          <button id="reset" class="round" type="button" aria-label="Сбросить ракурс" title="Сбросить ракурс">↺</button>
+        </div>
+        <p class="note"><i></i> Авторская версия / <span>2026</span></p>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="stage-grid" aria-hidden="true"></div>
+        <div class="stage-mark" aria-hidden="true">TH</div>
+        <div id="viewer" class="viewer" tabindex="0" role="region" aria-label="3D-модель. Перетащите, чтобы повернуть; стрелки тоже работают."></div>
+        <div class="stage-top"><span class="live"><i></i> LIVE OBJECT</span><span>TRY / HARD</span></div>
+        <div class="stage-bottom"><span>↔ ПОТЯНИ, ЧТОБЫ ВРАЩАТЬ</span><strong id="degrees">0°</strong></div>
+        <div class="zoom"><button id="zoom-in" type="button" aria-label="Приблизить">+</button><button id="zoom-out" type="button" aria-label="Отдалить">−</button></div>
+      </div>
+    </section>
+
+    <section class="archive" aria-labelledby="archive-title">
+      <div><p class="eyebrow"><b>02</b><span>REFERENCE FRAMES</span></p><h2 id="archive-title">Лицо проекта.</h2></div>
+      <p class="archive-copy">Модель собрана как цифровой сувенир из визуального языка TRY/HARD: портрет, знак и немного самоиронии.</p>
+      <div class="film" aria-label="Фотографии из портфолио">
+        <figure><img src="../assets/images/portrait-hero.webp" alt="Портрет автора TRY/HARD" loading="lazy"><figcaption>PORTRAIT / 01</figcaption></figure>
+        <figure><img src="../assets/images/portrait-about.webp" alt="Портрет автора, деталь" loading="lazy"><figcaption>PORTRAIT / 02</figcaption></figure>
+        <figure class="quote"><span>MAKE<br><em>it feel.</em></span><figcaption>TRY / HARD</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer><a href="../">← Вернуться в портфолио</a><span>INTERACTIVE PORTRAIT / 001</span></footer>
+  <script src="lite.js"></script>
+</body>
+</html>
